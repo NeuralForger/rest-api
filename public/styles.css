@@ -1,0 +1,9 @@
+body{font-family:Segoe UI,Arial,sans-serif;margin:20px;background:#f6f8fa}
+.container{max-width:1000px;margin:0 auto;background:#fff;padding:20px;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+h1{margin-top:0}
+.controls{display:flex;gap:16px}
+.controls form{flex:1;padding:10px;border:1px solid #e1e4e8;border-radius:6px}
+input{display:block;width:100%;padding:8px;margin:6px 0}
+button{padding:8px 12px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{border:1px solid #e1e4e8;padding:8px;text-align:left}

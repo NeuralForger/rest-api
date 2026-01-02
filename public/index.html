@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CRUD UI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Records</h1>
+
+    <section class="controls">
+      <form id="createForm">
+        <h2>Create Record</h2>
+        <input name="name" placeholder="Name" required />
+        <input name="dept" placeholder="Dept" required />
+        <input name="age" type="number" placeholder="Age" required />
+        <input name="year" type="number" placeholder="Year" required />
+        <button type="submit">Create</button>
+      </form>
+
+      <form id="editForm">
+        <h2>Edit Record (PUT)</h2>
+        <input name="id" placeholder="ID" readonly />
+        <input name="name" placeholder="Name" />
+        <input name="dept" placeholder="Dept" />
+        <input name="age" type="number" placeholder="Age" />
+        <input name="year" type="number" placeholder="Year" />
+        <button id="putBtn" type="button">Update</button>
+        <button id="patchBtn" type="button">Patch (name/dept/year)</button>
+      </form>
+
+      <form id="bulkForm">
+        <h2>Bulk Update (PATCH)</h2>
+        <input name="name" placeholder="Name (optional)" />
+        <input name="dept" placeholder="Dept (optional)" />
+        <input name="year" type="number" placeholder="Year (optional)" />
+        <button type="submit">Bulk Update</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>All Records</h2>
+      <table id="recordsTable">
+        <thead><tr><th>ID</th><th>Name</th><th>Dept</th><th>Age</th><th>Year</th><th>Actions</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
